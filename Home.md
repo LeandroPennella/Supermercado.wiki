@@ -1,4 +1,4 @@
-### Supermercado 
+# Supermercado 
 
 ## Stock
 
